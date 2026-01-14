@@ -1,0 +1,163 @@
+{
+    "ConfigInfo": [
+        {
+            "Key": "\u672C\u914D\u7F6E\u6587\u4EF6\u8BF4\u660E"
+        },
+        {
+            "Key": "MagicGamePanel",
+            "Value": "UIPanel\\MagicGamePanel"
+        },
+        {
+            "Key": "MagicSettingPanel",
+            "Value": "UIPanel\\MagicSettingPanel"
+        },
+        {
+            "Key": "SkateIndex",
+            "Value": "UIPanel\\SkateIndex"
+        },
+        {
+            "Key": "MagicLevelCompletePanel",
+            "Value": "UIPanel\\MagicLevelCompletePanel"
+        },
+        {
+            "Key": "SkateAbleToCarve",
+            "Value": "UIPanel\\SkateAbleToCarve"
+        },
+        {
+            "Key": "MagicSlotGamePanel",
+            "Value": "UIPanel\\MagicSlotGamePanel"
+        },
+        {
+            "Key": "MagicChestOnceRewardPanel",
+            "Value": "UIPanel\\MagicChestOnceRewardPanel"
+        },
+        {
+            "Key": "MagicChestSumRewardPanel",
+            "Value": "UIPanel\\MagicChestSumRewardPanel"
+        },
+        {
+            "Key": "MagicCoinPigPanel",
+            "Value": "UIPanel\\MagicCoinPigPanel"
+        },
+        {
+            "Key": "MagicDailyACardPanel",
+            "Value": "UIPanel\\MagicDailyACardPanel"
+        },
+        {
+            "Key": "MagicDailyCashPanel",
+            "Value": "UIPanel\\MagicDailyCashPanel"
+        },
+        {
+            "Key": "MagicLuckyCashPanel",
+            "Value": "UIPanel\\MagicLuckyCashPanel"
+        },
+        {
+            "Key": "MagicLuckyACardPanel",
+            "Value": "UIPanel\\MagicLuckyACardPanel"
+        },
+        {
+            "Key": "MagicLuckyFragmentPanel",
+            "Value": "UIPanel\\MagicLuckyFragmentPanel"
+        },
+        {
+            "Key": "MagicLuckyKeyPanel",
+            "Value": "UIPanel\\MagicLuckyKeyPanel"
+        },
+        {
+            "Key": "MagicLuckyWheelPanel",
+            "Value": "UIPanel\\MagicLuckyWheelPanel"
+        },
+        {
+            "Key": "MagicOpenChestPanel",
+            "Value": "UIPanel\\MagicOpenChestPanel"
+        },
+        {
+            "Key": "MagicFlyBubbleCashPanel",
+            "Value": "UIPanel\\MagicFlyBubbleCashPanel"
+        },
+        {
+            "Key": "MagicGameInstructionsPanel",
+            "Value": "UIPanel\\MagicGameInstructionsPanel"
+        },
+        {
+            "Key": "MagicAddSpinPanel",
+            "Value": "UIPanel\\MagicAddSpinPanel"
+        },
+        {
+            "Key": "MagicWinPanel",
+            "Value": "UIPanel\\MagicWinPanel"
+        },
+        {
+            "Key": "MythWishCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythWishCarve"
+        },
+        {
+            "Key": "MythTemperCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythTemperCarve"
+        },
+        {
+            "Key": "MythScanTemperCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythScanTemperCarve"
+        },
+        {
+            "Key": "MythRaceWishCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythRaceWishCarve"
+        },
+        {
+            "Key": "MythWhigLawCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythWhigLawCarve"
+        },
+        {
+            "Key": "ExhibitorLaborCarve",
+            "Value": "UIPanel\\SlotsPanel\\ExhibitorLaborCarve"
+        },
+        {
+            "Key": "MythStintMythCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythStintMythCarve"
+        },
+        {
+            "Key": "MythStintStarkCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythStintStarkCarve"
+        },
+        {
+            "Key": "MythStintZoneCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythStintZoneCarve"
+        },
+        {
+            "Key": "MythStintZoneTemperCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythStintZoneTemperCarve"
+        },
+        {
+            "Key": "MythEinkornCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythEinkornCarve"
+        },
+        {
+            "Key": "OverirrigationCarve",
+            "Value": "UIPanel\\SlotsPanel\\OverirrigationCarve"
+        },
+        {
+            "Key": "MythLampWindCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythLampWindCarve"
+        },
+        {
+            "Key": "MythADTemperCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythADTemperCarve"
+        },
+        {
+            "Key": "MythLampWindCandidCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythLampWindCandidCarve"
+        },
+        {
+            "Key": "MythAbleToCarve",
+            "Value": "UIPanel\\SlotsPanel\\MythAbleToCarve"
+        },
+        {
+            "Key": "CashOutPanel",
+            "Value": "UIPanel\\CashOutPanel"
+        },
+        {
+            "Key": "AlphaCarve",
+            "Value": "UIPanel\\AlphaCarve"
+        }
+    ]
+}

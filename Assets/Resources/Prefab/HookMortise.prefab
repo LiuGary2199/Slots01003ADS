@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7723475983547272525
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7723475983472246052}
+  - component: {fileID: 7723475983569929108}
+  - component: {fileID: 7723475983376760144}
+  - component: {fileID: 7723475983806661215}
+  - component: {fileID: 7723475983420255405}
+  - component: {fileID: 7723475983182198550}
+  - component: {fileID: 7723475983209161046}
+  m_Layer: 0
+  m_Name: HookMortise
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7723475983472246052
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7723475983547272525}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7723475983569929108
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7723475983547272525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50a2157bf222ef045b77339d5d8b5f5e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  BaseUrl: http://gentleoasis.top/
+  BaseLoginUrl: http://gentleoasis.top//api/client/user/getId?gameCode=
+  BaseConfigUrl: http://gentleoasis.top//api/client/config?gameCode=
+  BaseTimeUrl: http://gentleoasis.top//api/client/common/current_timestamp?gameCode=
+  BaseAdjustUrl: http://gentleoasis.top//api/client/user/setAdjustId?gameCode=
+  GameCode: 21157
+  Channel: AppStore
+  country: 
+  adManager: {fileID: 0}
+  gaid: 
+  aid: 
+  idfa: 
+  ready: 0
+--- !u!114 &7723475983376760144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7723475983547272525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b311021ec42bbd42b3f776cda0da69f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &7723475983806661215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7723475983547272525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20f9e9f138095c3469e172a7c0f0feb0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  appid: 6636467577
+--- !u!114 &7723475983420255405
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7723475983547272525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3243422a1b8247438cd1c63a91660a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  adjustID: nw74dmkjh0jk
+--- !u!114 &7723475983182198550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7723475983547272525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2214f3eb13f26044a97a650c99ff5a19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  MonoPolyCash: 0
+  target: {fileID: 0}
+  isDelete: 0
+--- !u!114 &7723475983209161046
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7723475983547272525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22dd5f2a30168a948a671c736877b531, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  IsInited: 0
+  StopScroll: 0
